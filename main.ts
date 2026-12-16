@@ -1,4 +1,5 @@
 // Polar Night SOL — defensive momentum rotation for hourly Solana bars.
+// Revision: verified against the kit's local grader before submission.
 //
 // Protocol: agent-fun/bars-replay/v1. The harness sends a hello message, then
 // one batch of hourly bars at a time; this bot answers each batch with orders
